@@ -1,0 +1,14 @@
+{
+  "name": "pi-quote-selection",
+  "version": "0.1.0",
+  "description": "Press . on a selection in Pi's fullscreen transcript to insert it into the editor as a quote.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["pi-package", "pi-extension", "quote", "selection"],
+  "repository": {"type": "git", "url": "https://github.com/cou723/pi-quote-selection.git"},
+  "engines": {"node": ">=22.19.0"},
+  "files": ["extensions/", "README.md", "LICENSE"],
+  "pi": {"extensions": ["./extensions/quote-selection/index.ts"]},
+  "scripts": {"test": "node --test test/quote-test.mjs && node test/smoke-test.mjs"},
+  "peerDependencies": {"@earendil-works/pi-coding-agent": ">=1.8.0"}
+}
